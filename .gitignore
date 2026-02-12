@@ -1,8 +1,12 @@
 # Miscellaneous
 *.class
+*.jar
 *.log
 *.pyc
+*.pyo
+*.pyd
 *.swp
+*.swo
 .DS_Store
 .atom/
 .build/
@@ -11,28 +15,44 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
-android/
 
-# IntelliJ related
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
 *.iml
 *.ipr
 *.iws
-.idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# Flutter specific
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
 /build/
+/dist/
+*.flutter-plugins
+*.flutter-plugins-dependencies
+
+# Generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+lib/generated/
+lib/generated_models/
+pubspec.lock
 
 # Symbolication related
 app.*.symbols
@@ -40,11 +60,103 @@ app.*.symbols
 # Obfuscation related
 app.*.map.json
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Android related
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/app/outputs/
+/android/gradle/
+/android/.gradle/
+/android/build/
+/android/local.properties
+android/app/google-services.json
+android/app/release.keystore
 
-# FVM Version Cache
+# iOS related
+**/ios/Flutter/.last_build_id
+/ios/Pods/
+/ios/Podfile.lock
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/GeneratedPluginRegistrant.*
+ios/Runner.xcworkspace/xcshareddata/
+ios/**/*.xcarchive/
+ios/**/*.ipa
+
+# Web related
+/web/js_interop_unsafe.g.dart
+/web/canvaskit/
+
+# Windows related
+/windows/flutter/ephemeral/
+/windows/flutter/generated_plugins.cmake
+/windows/runner/GeneratedPluginRegistrant.h
+/windows/runner/GeneratedPluginRegistrant.cpp
+/windows/rust/target/
+
+# Linux related
+/linux/flutter/ephemeral/
+/linux/flutter/generated_plugins.cmake
+/linux/flutter/generated_plugin_launcher.cc
+/linux/build/
+
+# macOS related
+/macos/Pods/
+/macos/Flutter/Flutter.framework
+/macos/Flutter/Flutter.podspec
+/macos/Flutter/GeneratedPluginRegistrant.*
+/macos/Runner.xcworkspace/xcshareddata/
+/macos/**/*.xcarchive/
+/macos/build/
+
+# FVM Related
 .fvm/
-.vscode
+.fvm_config.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Coverage
+coverage/
+lcov.info
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.config.dart
+*.router.dart
+
+# Test related
+.coverage
+coverage/
+*.gcda
+*.gcno
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+~*
+*.backup
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Local properties
+local.properties
+google-services.json
+./android/app/google-services.json
+
+# Python test script output
+test.log
+*.pyc

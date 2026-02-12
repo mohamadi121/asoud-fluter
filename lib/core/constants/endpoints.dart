@@ -4,7 +4,7 @@ class Endpoints {
   static String token = 'token';
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'https://asoud.ir/api/v1/',
+    defaultValue: 'http://api.asoud.ir/api/v1/',
   );
   // static String baseUrl = 'http://5.34.201.94/api/v1/';
 
